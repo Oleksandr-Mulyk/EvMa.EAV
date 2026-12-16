@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/docs/" />
+  <Folder Name="/Solution Items/">
+    <File Path="LICENSE.txt" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/EvMa.EAV/EvMa.EAV.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EvMa.EAV.IntegrationTests/EvMa.EAV.IntegrationTests.csproj" />
+    <Project Path="tests/EvMa.EAV.UnitTests/EvMa.EAV.UnitTests.csproj" />
+  </Folder>
+</Solution>
