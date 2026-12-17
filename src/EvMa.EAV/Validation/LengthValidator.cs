@@ -1,6 +1,6 @@
 ﻿namespace EvMa.EAV.Validation
 {
-    public class LengthValidator<T> : IEavValidator<string, LengthValidatorOptions>
+    public class LengthValidator : IEavValidator<string, LengthValidatorOptions>
     {
         public LengthValidator()
         {
