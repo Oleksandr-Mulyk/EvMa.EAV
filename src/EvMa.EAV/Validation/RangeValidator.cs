@@ -12,7 +12,10 @@
             throw new NotImplementedException();
         }
 
-        public static EavValidatorDefinition CreateDefinition(OptionalValue<T> minValue, OptionalValue<T> maxValue)
+        public static EavValidatorDefinition CreateDefinition(
+            OptionalValue<T> minValue = default,
+            OptionalValue<T> maxValue = default
+            )
         {
             throw new NotImplementedException();
         }

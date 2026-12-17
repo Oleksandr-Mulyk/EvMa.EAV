@@ -1,7 +1,14 @@
-﻿namespace EvMa.EAV
+﻿using System.Diagnostics.CodeAnalysis;
+
+namespace EvMa.EAV
 {
-    public readonly struct OptionalValue<T>
+    public readonly record struct OptionalValue<T>
     {
+        public OptionalValue(T value)
+        {
+            throw new NotImplementedException();
+        }
+
         public bool IsDefined { get; }
 
         public T Value => throw new NotImplementedException();
@@ -13,7 +20,22 @@
             throw new NotImplementedException();
         }
 
+        public bool TryGetValue([MaybeNullWhen(false)] out T value)
+        {
+            throw new NotImplementedException();
+        }
+
+        public T GetValueOrDefault(T defaultValue)
+        {
+            throw new NotImplementedException();
+        }
+
         public static implicit operator OptionalValue<T>(T value)
+        {
+            throw new NotImplementedException();
+        }
+
+        public static explicit operator T(OptionalValue<T> value)
         {
             throw new NotImplementedException();
         }

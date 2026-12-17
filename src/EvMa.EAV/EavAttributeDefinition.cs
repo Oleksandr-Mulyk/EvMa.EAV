@@ -18,7 +18,7 @@ namespace EvMa.EAV
 
         public bool IsNullable { get; }
 
-        public EavDefaultValue DefaultValue { get; }
+        public OptionalValue<object?> DefaultValue { get; }
 
         public IReadOnlyCollection<EavValidatorDefinition> Validators { get; }
     }
