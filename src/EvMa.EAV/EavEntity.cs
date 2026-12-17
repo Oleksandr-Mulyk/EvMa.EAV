@@ -2,28 +2,18 @@
 
 namespace EvMa.EAV
 {
-    public abstract class EavEntity : DynamicObject
+    public abstract class EavEntity : DynamicObject, IEavEntity
     {
         protected EavEntity()
         {
             throw new NotImplementedException();
         }
 
-        public EavEntityState EavState
-        {
-            get
-            {
-                throw new NotImplementedException();
-            }
-        }
+        public string EavCode => throw new NotImplementedException();
 
-        public EavAttributeValues AttributeValues
-        {
-            get
-            {
-                throw new NotImplementedException();
-            }
-        }
+        public EavEntityState EavState { get; }
+
+        public EavAttributeValues AttributeValues { get; }
 
         public override bool TryGetMember(GetMemberBinder binder, out object? result)
         {
