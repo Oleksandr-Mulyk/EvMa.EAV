@@ -58,13 +58,17 @@ namespace EvMa.EAV
         }
 
         /// <summary>
-        /// Registers an EAV validator under the specified name.
+        /// Registers an EAV validator for the specified attribute value type.
         /// </summary>
         /// <typeparam name="TValue">The type of the attribute value to validate.</typeparam>
         /// <typeparam name="TOptions">The type of the validator configuration options.</typeparam>
         /// <typeparam name="TValidator">The type of the validator to register.</typeparam>
-        /// <param name="code">The name used to identify the registered validator.</param>
+        /// <param name="code">The code used to identify the registered validator.</param>
         /// <returns>The same builder instance so that additional configuration can be chained.</returns>
+        /// <remarks>
+        /// A registered validator is uniquely identified by its code and attribute value type.
+        /// Codes beginning with the <c>Eav.</c> prefix are reserved for built-in EAV validators.
+        /// </remarks>
         public virtual EavOptionsBuilder RegisterValidator<TValue, TOptions, TValidator>(string code)
            where TValidator : IEavValidator<TValue, TOptions>
         {
