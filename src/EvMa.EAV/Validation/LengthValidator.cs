@@ -1,4 +1,6 @@
-﻿namespace EvMa.EAV.Validation
+﻿using System.Diagnostics.CodeAnalysis;
+
+namespace EvMa.EAV.Validation
 {
     public class LengthValidator : IEavValidator<string, LengthValidatorOptions>
     {
@@ -7,7 +9,11 @@
             throw new NotImplementedException();
         }
 
-        public virtual EavValidationError? Validate(string value, LengthValidatorOptions options)
+        public virtual bool TryValidate(
+            string value,
+            LengthValidatorOptions options,
+            [NotNullWhen(false)] out string? errorMessage
+            )
         {
             throw new NotImplementedException();
         }

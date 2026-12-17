@@ -1,4 +1,6 @@
-﻿namespace EvMa.EAV.Validation
+﻿using System.Diagnostics.CodeAnalysis;
+
+namespace EvMa.EAV.Validation
 {
     public class RegexValidator : IEavValidator<string, string>
     {
@@ -7,7 +9,7 @@
             throw new NotImplementedException();
         }
 
-        public virtual EavValidationError? Validate(string value, string pattern)
+        public virtual bool TryValidate(string value, string pattern, [NotNullWhen(false)] out string? errorMessage)
         {
             throw new NotImplementedException();
         }

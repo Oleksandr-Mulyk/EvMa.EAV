@@ -1,4 +1,6 @@
-﻿namespace EvMa.EAV.Validation
+﻿using System.Diagnostics.CodeAnalysis;
+
+namespace EvMa.EAV.Validation
 {
     public class EmailAddressValidator : IEavValidator<string, object?>
     {
@@ -7,7 +9,7 @@
             throw new NotImplementedException();
         }
 
-        public virtual EavValidationError? Validate(string value, object? options)
+        public virtual bool TryValidate(string value, object? options, [NotNullWhen(false)] out string? errorMessage)
         {
             throw new NotImplementedException();
         }

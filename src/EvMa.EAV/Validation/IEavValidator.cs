@@ -1,7 +1,12 @@
-﻿namespace EvMa.EAV.Validation
+﻿using System.Diagnostics.CodeAnalysis;
+
+namespace EvMa.EAV.Validation
 {
     public interface IEavValidator<TValue, TOptions>
     {
-        public EavValidationError? Validate(TValue value, TOptions options);
+        public interface IEavValidator<in TValue, in TOptions>
+        {
+            public bool TryValidate(TValue value, TOptions options, [NotNullWhen(false)] out string? errorMessage);
+        }
     }
 }

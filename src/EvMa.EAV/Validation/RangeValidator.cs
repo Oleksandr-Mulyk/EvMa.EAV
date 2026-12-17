@@ -1,4 +1,6 @@
-﻿namespace EvMa.EAV.Validation
+﻿using System.Diagnostics.CodeAnalysis;
+
+namespace EvMa.EAV.Validation
 {
     public class RangeValidator<T> : IEavValidator<T, RangeValidatorOptions<T>> where T : IComparable<T>
     {
@@ -7,7 +9,11 @@
             throw new NotImplementedException();
         }
 
-        public virtual EavValidationError? Validate(T value, RangeValidatorOptions<T> options)
+        public virtual bool TryValidate(
+            T value,
+            RangeValidatorOptions<T> options,
+            [NotNullWhen(false)] out string? errorMessage
+            )
         {
             throw new NotImplementedException();
         }
