@@ -53,7 +53,7 @@ namespace EvMa.EAV
             throw new NotImplementedException();
         }
 
-        public virtual void DeleteAttributeSet(string code, bool deleteAttributes = false)
+        public virtual void DeleteAttributeSet(string code, bool deleteInaccessibleValues = false)
         {
             throw new NotImplementedException();
         }
