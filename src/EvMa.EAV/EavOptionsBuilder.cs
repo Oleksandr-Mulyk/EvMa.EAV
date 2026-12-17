@@ -20,7 +20,7 @@ namespace EvMa.EAV
             throw new NotImplementedException();
         }
 
-        public virtual EavOptionsBuilder RegisterType<T>(string typeName, Action<PropertyBuilder<T>>? action = null)
+        public virtual EavOptionsBuilder RegisterType<T>(Action<PropertyBuilder<T>>? action = null)
         {
             throw new NotImplementedException();
         }

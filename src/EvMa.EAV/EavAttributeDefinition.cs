@@ -29,11 +29,6 @@ namespace EvMa.EAV
         public string EntityTypeCode { get; }
 
         /// <summary>
-        /// Gets the code of the EAV data type associated with the attribute.
-        /// </summary>
-        public string DataTypeCode { get; }
-
-        /// <summary>
         /// Gets the CLR type of the attribute value.
         /// </summary>
         public Type ValueType { get; }

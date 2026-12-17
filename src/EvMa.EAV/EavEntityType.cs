@@ -6,6 +6,6 @@
 
         public Type ClrType { get; }
 
-        public IReadOnlyCollection<EavDataType> SupportedTypes { get; }
+        public IReadOnlyCollection<Type> SupportedTypes { get; }
     }
 }
