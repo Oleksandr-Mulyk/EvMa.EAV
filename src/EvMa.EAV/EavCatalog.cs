@@ -14,7 +14,7 @@ namespace EvMa.EAV
             string code,
             string displayName,
             bool isNullable,
-            EavDefaultValue? defaultValue = null,
+            EavDefaultValue? defaultValue = default,
             IEnumerable<EavValidatorDefinition>? validators = null
             )
         {
@@ -26,7 +26,7 @@ namespace EvMa.EAV
             string displayName,
             Type valueType,
             bool isNullable,
-            EavDefaultValue? defaultValue = null,
+            EavDefaultValue? defaultValue = default,
             IEnumerable<EavValidatorDefinition>? validators = null
             )
         {
