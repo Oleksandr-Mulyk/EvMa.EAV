@@ -1,6 +1,6 @@
 ﻿namespace EvMa.EAV.Validation
 {
-    public class EavValidationError
+    public record EavValidationError
     {
         public required string AttributeCode { get; init; }
 

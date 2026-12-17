@@ -2,7 +2,7 @@
 
 namespace EvMa.EAV
 {
-    public class EavEntity : DynamicObject
+    public abstract class EavEntity : DynamicObject
     {
         protected EavEntity()
         {

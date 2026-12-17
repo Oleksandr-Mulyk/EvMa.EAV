@@ -1,6 +1,6 @@
 ﻿namespace EvMa.EAV
 {
-    public class EavDefaultValue
+    public readonly struct EavDefaultValue
     {
         public bool IsDefined { get; }
 
