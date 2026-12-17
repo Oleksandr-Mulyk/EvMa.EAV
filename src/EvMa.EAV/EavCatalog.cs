@@ -4,22 +4,6 @@ namespace EvMa.EAV
 {
     public class EavCatalog
     {
-//        EntityType : EavEntityType { get; }
-//│   ├── Attributes : IQueryable<EavAttributeDefinition> { get; }
-//        [virtual]
-//│   ├── AttributeSets : IQueryable<EavAttributeSet> { get; }
-//        [virtual]
-//│   ├── CreateAttribute<T>(string, string, bool, EavDefaultValue, IEnumerable<EavValidatorDefinition>?) : EavAttributeDefinition[virtual]
-//│   ├── CreateAttribute(string, string, Type, bool, EavDefaultValue, IEnumerable<EavValidatorDefinition>?) : EavAttributeDefinition[virtual]
-//│   ├── RenameAttribute(string, string) : void [virtual]
-//│   ├── DeleteAttribute(string) : void [virtual]
-//│   ├── CreateAttributeSet(string, string) : EavAttributeSet[virtual]
-//│   ├── RenameAttributeSet(string, string) : void [virtual]
-//│   ├── DeleteAttributeSet(string, bool) : void [virtual]
-//│   ├── AddAttributeToSet(string, string) : void [virtual]
-//│   ├── DetachAttributeFromSet(string, string) : void [virtual]
-//│   └── RemoveAttributeFromSet(string, string) : void [virtual]
-
         public EavEntityType EntityType { get; }
 
         public virtual IQueryable<EavAttributeDefinition> Attributes { get; }
@@ -29,8 +13,8 @@ namespace EvMa.EAV
         public virtual EavAttributeDefinition CreateAttribute<T>(
             string code,
             string displayName,
-            bool isRequired,
-            EavDefaultValue defaultValue,
+            bool isNullable,
+            EavDefaultValue? defaultValue = null,
             IEnumerable<EavValidatorDefinition>? validators = null
             )
         {
@@ -41,8 +25,8 @@ namespace EvMa.EAV
             string code,
             string displayName,
             Type valueType,
-            bool isRequired,
-            EavDefaultValue defaultValue,
+            bool isNullable,
+            EavDefaultValue? defaultValue = null,
             IEnumerable<EavValidatorDefinition>? validators = null
             )
         {
