@@ -39,5 +39,10 @@ namespace EvMa.EAV
         {
             throw new NotImplementedException();
         }
+
+        public override string ToString()
+        {
+            throw new NotImplementedException();
+        }
     }
 }

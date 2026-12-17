@@ -5,7 +5,7 @@ namespace EvMa.EAV
 {
     public class EavEntityState
     {
-        public EavEntityState(object entity)
+        public EavEntityState(IEavEntity entity)
         {
             throw new NotImplementedException();
         }
