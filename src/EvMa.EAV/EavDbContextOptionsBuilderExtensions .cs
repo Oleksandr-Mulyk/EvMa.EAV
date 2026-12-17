@@ -4,20 +4,20 @@ namespace EvMa.EAV
 {
     public static class EavDbContextOptionsBuilderExtensions
     {
-        public static DbContextOptionsBuilder UseEav(
-            this DbContextOptionsBuilder optionsBuilder,
-            Action<EavOptionsBuilder>? action
-            )
+        extension(DbContextOptionsBuilder optionsBuilder)
         {
-            throw new NotImplementedException();
+            public DbContextOptionsBuilder UseEav(Action<EavOptionsBuilder>? action)
+            {
+                throw new NotImplementedException();
+            }
         }
 
-        public static DbContextOptionsBuilder<TContext> UseEav<TContext>(
-            this DbContextOptionsBuilder<TContext> optionsBuilder,
-            Action<EavOptionsBuilder>? action
-            ) where TContext : DbContext
+        extension<TContext>(DbContextOptionsBuilder<TContext> optionsBuilder) where TContext : DbContext
         {
-            throw new NotImplementedException();
+            public DbContextOptionsBuilder<TContext> UseEav(Action<EavOptionsBuilder>? action)
+            {
+                throw new NotImplementedException();
+            }
         }
     }
 }

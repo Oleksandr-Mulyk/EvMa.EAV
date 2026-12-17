@@ -21,10 +21,7 @@ namespace EvMa.EAV
                 throw new NotImplementedException();
             }
 
-            public bool TryGetAttributeValue<T>(
-                string attributeCode,
-                [MaybeNullWhen(false)] out T value
-                )
+            public bool TryGetAttributeValue<T>(string attributeCode, [MaybeNullWhen(false)] out T value)
             {
                 throw new NotImplementedException();
             }
@@ -34,10 +31,7 @@ namespace EvMa.EAV
                 throw new NotImplementedException();
             }
 
-            public bool TryGetAttributeValue(
-                string attributeCode,
-                out object? value
-                )
+            public bool TryGetAttributeValue(string attributeCode, out object? value)
             {
                 throw new NotImplementedException();
             }
