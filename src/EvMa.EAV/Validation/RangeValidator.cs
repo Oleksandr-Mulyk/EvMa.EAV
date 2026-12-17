@@ -6,11 +6,13 @@
         {
             throw new NotImplementedException();
         }
+
         public virtual EavValidationError? Validate(T value, RangeValidatorOptions<T> options)
         {
             throw new NotImplementedException();
         }
-        public static EavValidatorDefinition CreateDefinition(T minValue, T maxValue)
+
+        public static EavValidatorDefinition CreateDefinition(OptionalValue<T> minValue, OptionalValue<T> maxValue)
         {
             throw new NotImplementedException();
         }
